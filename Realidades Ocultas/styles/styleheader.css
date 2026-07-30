@@ -1,0 +1,77 @@
+header{
+  width: 100%;
+
+}
+
+/* El contenedor general del header fija la altura y el GIF de fondo completo */
+.header-scroll {
+  position: relative;
+  background-image: url('../assets/img/fondo.gif'); /* Tu GIF */
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.header-sec {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* SECCIÓN 1: Se queda fija al inicio */
+.seccion-1 {
+
+  color: white;
+
+
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* Transición para ocultar SOLO el texto, no la sección */
+.seccion-1 .contenido {
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.seccion-1.oculto .contenido {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* SECCIÓN 2: Sube por encima con tinte transparente */
+.seccion-2 {
+  position: relative;
+  z-index: 2;
+  background-color: #08191081;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.grid-secciones {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.seccionesheader {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seccionesheader h1{
+  color:#C3D200;
+}
+
+.seccionesheader p{
+  color:white;
+  font-size: 20px;
+}
+
+.tag{
+  color: #C3D200;
+}

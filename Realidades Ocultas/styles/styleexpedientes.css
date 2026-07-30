@@ -1,0 +1,10 @@
+.expedientes{
+    width: 80%;
+}
+
+.textoexpedientes{
+    border-bottom: 1px solid #C3D200;
+    height: 200px;
+
+    color: white;
+}
