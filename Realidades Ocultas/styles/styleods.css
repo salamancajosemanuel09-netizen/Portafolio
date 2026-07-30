@@ -1,0 +1,46 @@
+.headlinearriba{
+
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 80%;
+    
+    gap: 20px;
+    padding: 20px;
+}
+
+.tagline{
+
+    display: flex;
+    justify-content: space-around;
+    height: 200px;
+}
+
+.punchline{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.punchline img{
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.lineauno{
+    color: white;
+}
+.lineados{
+    color: #C3D200;
+}
+
+.headlinearriba p{
+    color: white;
+    font-size: 12px;
+}

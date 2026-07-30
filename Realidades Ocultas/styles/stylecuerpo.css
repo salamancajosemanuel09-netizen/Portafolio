@@ -1,0 +1,34 @@
+.cuerpo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+
+    width: 80%;
+
+}
+
+.textocuerpo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;    
+    justify-content: center;
+}
+
+.textocuerpo p{
+    color: #e41f1e;
+    text-align: center;
+    font-size: 8px;
+}
+
+.titucu1{
+    color: white;
+}
+
+.titucu2{
+    color: #C3D200;
+}
+
+.ultimocuerpo{
+    color: white !important;
+}
